@@ -23,8 +23,8 @@
     "arts/easy-digital-downloads-stubs": "^3.0",
     "arts/edd-recurring-stubs": "^2.13",
     "arts/edd-software-licensing-stubs": "^3.8",
-    "php-stubs/wordpress-stubs": "^6.9",
-    "php-stubs/wp-cli-stubs": "^2.12"
+    "php-stubs/wordpress-stubs": "^6.9 || ^7.0",
+    "php-stubs/wp-cli-stubs": "^2.12 || ^3.0"
   },
   "require-dev": {
     "php-stubs/generator": "^0.9",

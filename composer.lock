@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4976c15a9bd06bcbee702155a945e745",
+    "content-hash": "c59c2061fc9081ed7a8543254c088b7c",
     "packages": [
         {
             "name": "arts/easy-digital-downloads-stubs",
